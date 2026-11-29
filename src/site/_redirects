@@ -1,5 +1,6 @@
 # Redirects from what the browser requests to what Netlify serves
 /home            /
+/charity         https://tiltify.com/@fatsackfails/gaming-tuesday-2026
 /featured        /posts/this-used-to-be-a-person-fallout-robobrain/
 /analytics       https://app.usefathom.com/share/urpahtzu/fatsackfails.com
 /crowdcontrol    https://interact.crowdcontrol.live/#/twitch/99376499
@@ -14,7 +15,6 @@
 /tip             https://ko-fi.com/fatsackfails/tip
 /kofi            https://ko-fi.com/fatsackfails
 /wishlist        https://store.steampowered.com/wishlist/profiles/76561198041739708/
-/charity         https://tiltify.com/@fatsackfails/gaming-tuesday-2025
 /birthdayweek    /posts/birthdayweek-2021
 /emotes          /posts/free-twitch-emotes/
 /badges          /posts/free-twitch-sub-badges/
