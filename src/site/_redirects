@@ -1,6 +1,6 @@
 # Redirects from what the browser requests to what Netlify serves
 /home            /
-/charity         https://tiltify.com/@fatsackfails/gaming-tuesday-2026
+/charity         https://tiltify.com/@miimoon/miimoons-2026-christmas-cheer
 /featured        /posts/this-used-to-be-a-person-fallout-robobrain/
 /analytics       https://app.usefathom.com/share/urpahtzu/fatsackfails.com
 /crowdcontrol    https://interact.crowdcontrol.live/#/twitch/99376499
